@@ -1,3 +1,8 @@
 ## Welcome to the Tutoriales_juegos_Python wiki!
-- Empathy map 1 [Juan Ramírez] 
-<img width="500" height="500" alt="Empathy map1" src="https://github.com/user-attachments/assets/cde2a528-e72d-40aa-9edf-047b204e261e" />
+Type | Question | Justification
+-- | -- | --
+Type 1 - App's telemetry | - How quickly does the interactive donation point map load? | - This is a telemetry question because it measures the app’s technical performance, stability, and responsiveness.
+Type 2 – Direct user experience improvement | - How many days has it been since the user’s last donation?<br>- Which donation points are closest to the user’s current location?<br>- What is the impact score of the user’s donations (e.g., families supported)?<br>- Are there current seasonal campaigns that match the user’s preferred cause? | - UX-focused, as the answer can be used to re-engage the user.<br>- Improves UX by guiding to accessible donation spots.<br>- Provides personalized feedback to boost motivation.<br>- Enhances UX by offering timely and personalized suggestions.
+Type 3 – Features analysis | - Which functionalities (filters, stories, dashboards, volunteering) are used the least per week?<br>- Do users engage more with charity profiles or seasonal campaigns?<br>- Are users engaging more with donation filters by cause or with charity profiles? | - Helps decide whether to improve/remove/redesign underused features.<br>- Supports strategic decisions on what to prioritize.<br>- Identifies which core functionality adds more value.
+Type 4 – Benefits from data | - Which neighborhoods show the highest donation activity and what items are most donated? | - Business can monetize or share insights with partners (charities, municipalities, brands).
+Type 5 – Mixed type | - At which points in the donation flow do users spend the most time, and can these points serve as premium spots for sponsorship? | - Mixed type: telemetry (time), UX (friction/engagement), business benefit (ad placement).
